@@ -106,6 +106,4 @@ client = OpenAI(
 - [ ] Add a `requirements.txt`
 - [ ] Rename the YouTube scripts with a `.py` extension
 
-## License
 
-Not yet specified.
